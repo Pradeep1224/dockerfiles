@@ -2,4 +2,4 @@ FROM almalinux:9
 ENV course="docker" \
     duration="10hrs"
 
-CMD ["sleep","30"]
+CMD ["sleep","300"]
